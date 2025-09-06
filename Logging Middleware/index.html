@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Log Creation Example</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+    #status {
+      margin-top: 10px;
+      font-size: 1.2em;
+    }
+    .error {
+      color: red;
+    }
+    .success {
+      color: green;
+    }
+  </style>
+</head>
+<body>
+  <h1>Log Creation Example</h1>
+  <button id="create-log-btn">Create Log</button>
+  <p id="status"></p>
+
+  <!-- ✅ Must be a module to support import/export -->
+  <script type="module" src="LogMiddleware.js"></script>
+</body>
+</html>
